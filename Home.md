@@ -4,7 +4,7 @@
 reddit-cli is a command line client for browsing [reddit](https://reddit.com). It is written in python3 using the [Python Reddit API Wrapper - praw](https://github.com/praw-dev/praw) package.
 
 ## **Features**
-###  reddit-cli has the following methods:
+###  reddit-cli has the following features:
 * Browse the profile of the authenticated user.
 * Search for a subreddit.
 * Browse a subreddit.
