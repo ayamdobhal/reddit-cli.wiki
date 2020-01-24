@@ -15,7 +15,7 @@ download and extract.
 
 * You can get your **client_id** and **client_secret** by creating an app through [this link](https://www.reddit.com/prefs/apps).
 
-5. To run the script, enter `python main.py`
+5. To run the script, enter `python -m reddit`
 * **Afterwards, follow the on screen instructions**
 ## **Linux**
 * Install python using `sudo apt update && sudo apt install python`
@@ -37,7 +37,7 @@ download and extract.
 "user_agent":"('platform:''com.package.reddit:v1.0''(by /u/username)')"}`
 * You can get your **client_id** and **client_secret** by creating an app through [this link](https://www.reddit.com/prefs/apps).
 
-5. To run the script, enter `python main.py`
+5. To run the script, enter `python -m reddit`
 * **Afterwards, follow the on screen instructions**
 ## **Android**
 * Install Termux from [Google Play](https://play.google.com/store/apps/details?id=com.termux) or [F-Droid](https://f-droid.org/en/packages/com.termux/).
@@ -65,6 +65,6 @@ download and extract.
 "user_agent":"('platform:''com.package.reddit:v1.0''(by /u/username)')"}`
 * You can get your **client_id** and **client_secret** by creating an app through [this link](https://www.reddit.com/prefs/apps).
 
-10. To run the script, enter `python main.py`
+10. To run the script, enter `python -m reddit`
 
 * **Afterwards, follow the on screen instructions**
