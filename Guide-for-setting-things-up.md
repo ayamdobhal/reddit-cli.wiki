@@ -34,7 +34,7 @@ download and extract.
 
 `{"client_id":"<client_id>",
 "client_secret":"<client_secret>",
-"user_agent":"('platform:''com.package.reddit:v1.0''(by /u/username)')"}`
+"user_agent":"('platform:"'com.package.reddit:v1.0''(by /u/username)')"}`
 * You can get your **client_id** and **client_secret** by creating an app through [this link](https://www.reddit.com/prefs/apps).
 
 5. To run the script, enter `python -m reddit`
